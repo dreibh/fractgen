@@ -115,9 +115,9 @@ jobs:
   # # #########################################################################
   # Package:
   #   name: Ubuntu Packaging
-  #   runs-on: ubuntu:resolute
   #   permissions:
   #     contents: read
+  #   runs-on: ubuntu:resolute
   #   steps:
   #     - uses: actions/checkout@v7
   #     - name: Packaging
