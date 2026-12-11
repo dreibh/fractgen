@@ -48,6 +48,8 @@ jobs:
 
     # ###### Build commands #################################################
     name: ${{ matrix.label }}
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     container:
       image: ${{ matrix.image }}
@@ -88,6 +90,8 @@ jobs:
 
     # ###### Build commands #################################################
     name: ${{ matrix.label }}
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -112,6 +116,8 @@ jobs:
   # Package:
   #   name: Ubuntu Packaging
   #   runs-on: ubuntu:resolute
+  #   permissions:
+  #     contents: read
   #   steps:
   #     - uses: actions/checkout@v7
   #     - name: Packaging
