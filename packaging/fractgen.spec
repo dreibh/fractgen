@@ -1,5 +1,5 @@
 Name: fractgen
-Version: 3.0.13
+Version: 3.0.14~rc0
 Release: 1
 Summary: Fractal Generator
 Group: Applications/Multimedia

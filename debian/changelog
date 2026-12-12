@@ -1,3 +1,11 @@
+fractgen (3.0.14~rc0-1ubuntu1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/watch: upgrade to version 5.
+  * debian/control: removed Priority field (default is used).
+
+ -- Thomas Dreibholz <thomas.dreibholz@gmail.com>  Sat, 12 Dec 2026 16:50:34 +0100
+
 fractgen (3.0.13-1ubuntu1) unstable; urgency=medium
 
   * New upstream release.
