@@ -24,7 +24,7 @@ PROJECT(fractgen LANGUAGES C CXX)
 
 SET(BUILD_MAJOR "3")
 SET(BUILD_MINOR "0")
-SET(BUILD_PATCH "13")
+SET(BUILD_PATCH "14~rc0")
 SET(BUILD_VERSION ${BUILD_MAJOR}.${BUILD_MINOR}.${BUILD_PATCH})
 STRING(REGEX MATCH "^[0-9]+(\\.[0-9]+)?(\\.[0-9]+)?(\\.[0-9]+)?" CMAKE_COMPAT_VERSION "${BUILD_MAJOR}.${BUILD_MINOR}.${BUILD_PATCH}")
 PROJECT(fractgen
@@ -157,13 +157,16 @@ ELSEIF (Qt5_FOUND)
 ENDIF()
 MESSAGE("Using Qt version ${QT_VERSION_MAJOR}!")
 
-FIND_PROGRAM(LRELEASE lrelease lrelease-qt${QT_VERSION_MAJOR}
-             PATHS /usr/pkg/qt${QT_VERSION_MAJOR}/bin
+FIND_PROGRAM(LRELEASE
+             NAMES lrelease-qt${QT_VERSION_MAJOR}
+                   lrelease${QT_VERSION_MAJOR}
+                   lrelease
+             NAMES_PER_DIR
+             HINTS ${QT_BIN_DIR}
+                   /usr/pkg/qt${QT_VERSION_MAJOR}/bin
                    /usr/local/lib/qt${QT_VERSION_MAJOR}/bin
                    /usr/lib64/qt${QT_VERSION_MAJOR}/bin
-                   /usr/lib/qt${QT_VERSION_MAJOR}/bin
-                   /usr/bin
-             REQUIRED)
+                   /usr/lib/qt${QT_VERSION_MAJOR}/bin)
 IF (LRELEASE)
    MESSAGE("LRelease found: ${LRELEASE}!")
 ELSE()

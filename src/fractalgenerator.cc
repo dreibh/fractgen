@@ -338,7 +338,7 @@ void FractalGeneratorApp::slotHelpAbout()
       "<p>%3</p>"
       "<p><a href=\"%4\">%4</a></p>").arg(
          QStringLiteral("FractGen"),
-         QStringLiteral(FRACTGEN_VERSION),
+         QStringLiteral(PROJECT_VERSION),
          QStringLiteral("Copyright (C) 2003-2027 by Thomas Dreibholz"),
          QStringLiteral("https://www.nntb.no/~dreibh/fractalgenerator/")
       )

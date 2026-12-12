@@ -35,7 +35,7 @@ int main(int argc, char *argv[])
    setenv("QT_QPA_PLATFORM", "offscreen", 1);
    QApplication application(argc, argv);
    QCoreApplication::setApplicationName(QStringLiteral("clifractgen"));
-   QCoreApplication::setApplicationVersion(QStringLiteral(FRACTGEN_VERSION));
+   QCoreApplication::setApplicationVersion(QStringLiteral(PROJECT_VERSION));
 
    // ====== Parse command-line arguments ===================================
    QCommandLineParser parser;

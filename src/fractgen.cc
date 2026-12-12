@@ -41,7 +41,7 @@ int main(int argc, char *argv[])
    QTranslator applicationTranslator;
    if(!applicationTranslator.load(QLatin1String("fractgen_") + QLocale::system().name())) {
       if(!applicationTranslator.load(QLatin1String("fractgen_") + QLocale::system().name(),
-                                     QStringLiteral(FRACTGEN_INSTALL_PREFIX) + QStringLiteral("/share/fractgen"))) {
+                                     QStringLiteral(PROJECT_INSTALL_PREFIX) + QStringLiteral("/share/fractgen"))) {
          // No translations for this locale -> using built-in strings.
       }
    }
@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
 #else
    QCoreApplication::setApplicationName(QStringLiteral("fractgen"));
 #endif
-   QCoreApplication::setApplicationVersion(QStringLiteral(FRACTGEN_VERSION));
+   QCoreApplication::setApplicationVersion(QStringLiteral(PROJECT_VERSION));
 
    // ====== Parse command-line arguments ===================================
    QCommandLineParser parser;
