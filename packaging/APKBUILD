@@ -1,6 +1,6 @@
 # Maintainer: Thomas Dreibholz <thomas.dreibholz@gmail.com>
 pkgname=fractgen
-pkgver=3.0.14~rc0
+pkgver=3.0.14
 pkgrel=1
 pkgdesc="Simple Qt/KDE-based fractal generator for Mandelbrot fractals"
 url="https://www.nntb.no/~dreibh/fractalgenerator/"

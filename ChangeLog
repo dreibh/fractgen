@@ -1,3 +1,184 @@
+commit 1a75e9579635f28ff5972f06a4527a9f22ba53f7
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Sat Dec 12 19:28:02 2026 +0100
+
+    Version bump.
+
+commit 0545724589220b7abcf960033591e89f6ed5b372
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Sat Dec 12 18:25:43 2026 +0100
+
+    Improved build scripts.
+
+commit 37f4270eb1dfa233c7df3fcd94ea8b2a4c5533f9
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Sat Dec 12 17:02:10 2026 +0100
+
+    Updated helper script.
+
+commit 27dcdd1e3e8fb8dcc724efc56f00741ac61535dd
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:19:00 2026 +0100
+
+    Updated workflows.
+
+commit 68b29c6a7768d5508ca1b86c85cd0d79a4357115
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:05:29 2026 +0100
+
+    Updated CMake file.
+
+commit b67a825bfadff9003d6553b2ec9cc4be4126e5a5
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 13:11:30 2026 +0100
+
+    Moved directories.
+
+commit b3114a2cdb80912520f1fd18cda61c4295b990fb
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 13:10:54 2026 +0100
+
+    Header updates.
+
+commit cedd15d5da1d553adb332aac6fe029e59e071a6a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 13:10:48 2026 +0100
+
+    Updated workflows.
+
+commit f4f2b813f14855c1961f8f414d9a7ff963e9947a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 13:06:34 2026 +0100
+
+    Updated CI configuration
+
+commit c61dad9c81dd5b8ba1ba3b8e0a5893744a9db7de
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 13:06:33 2026 +0100
+
+    Updated CI scripts
+
+commit 647131f6897cd909ff6ad254185d44875ce80667
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Mon Oct 12 14:55:31 2026 +0200
+
+    Updated workflows.
+
+commit 6b1b81a8fb42e439d96de0c3a8819399f84e40fc
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Thu Oct 8 13:41:09 2026 +0200
+
+    Updated GitHub workflows.
+
+commit 49f9b804aab04024c93fccc67ca8640684f385e5
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Thu Oct 8 13:40:35 2026 +0200
+
+    Updated build helper script.
+
+commit 7be581fcaec28487da8831b0556d18960001a5e3
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 13:52:42 2026 +0200
+
+    Updated documentation.
+
+commit d9b1177b8de130e4ff8b24d3d83e3eb1db4eecf1
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 12:31:16 2026 +0200
+
+    Dependency hint fixes for OpenSUSE.
+
+commit f5319bf409cf0fe085bfe9bad5a6190cd9e9eb8f
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Sat Sep 12 16:37:04 2026 +0100
+
+    Updated build helper script.
+
+commit 23e6b57e555d0f4187b9fbc1d3965ac8507ace34
+Merge: 4ebad04 6404137
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:49:37 2026 +0200
+
+    Merge branch 'master' of github.com:dreibh/fractgen
+
+commit 4ebad043438068b141551b0d2e8859ced85e013b
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:49:31 2026 +0200
+
+    Minor update.
+
+commit 6404137102f3b8d193bbcc1d934c465564dbbbfe
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 15:48:55 2026 +0000
+
+    Another try with the Qt path handling.
+
+commit 0d0805a69ca9e8de002ba644128e54d845ac00d4
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 15:44:42 2026 +0000
+
+    Some progress.
+
+commit be770e07a041a944997b19db2dbe7b4ac679d10a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:34:16 2026 +0200
+
+    Yet another try.
+
+commit 32f150a8ad92ea5a4ee5f287b039a5ba2d94a1b0
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:27:46 2026 +0200
+
+    Yet another update.
+
+commit bed3318b5fdbda40c417303643ce7656fbe5bf6e
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:15:32 2026 +0200
+
+    Code formatting fix.
+
+commit 1e86dca71327acb903cf6e2ac9e367b978545d28
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:14:43 2026 +0200
+
+    Minor clean-ups.
+
+commit 203176601fddb4c727b93bc8b20a20d54f7dba8a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 17:11:59 2026 +0200
+
+    Minor CMakeLists.txt update.
+
+commit e943e60ea8d75312994991f384c08b5ab1ac407c
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 16:50:01 2026 +0200
+
+    Updated build helper script.
+
+commit 5d3f2de703268b1936a37ea93873dea43968d4e1
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 16:49:46 2026 +0200
+
+    Updated CI scripts
+
+commit 40e2ebcad7660cb5b96da95ce78c82f45e6eca9b
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Sep 4 14:45:10 2026 +0000
+
+    Improved Qt detection in CMakeLists.txt.
+
+commit cf131e4791b855f063f6af2a6dba45c52b9beb46
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Jul 31 13:21:47 2026 +0200
+
+    Updated APKBUILD file.
+
+commit a2b9d42bd70bd4b0c7a6aa96773270169a6008f7
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Jul 31 13:17:16 2026 +0200
+
+    New release fractgen-3.0.13.
+
 commit c1eabec16d86c5de954e27adaf801c5f68812925
 Author: Thomas Dreibholz <dreibh@simula.no>
 Date:   Sat Jul 18 16:44:14 2026 +0200

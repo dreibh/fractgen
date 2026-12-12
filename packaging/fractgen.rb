@@ -1,7 +1,7 @@
 class Fractgen < Formula
   desc "Fractal Generator"
   homepage "https://www.nntb.no/~dreibh/fractalgenerator/"
-  url "https://www.nntb.no/~dreibh/fractalgenerator/download/fractgen-3.0.14~rc0.tar.xz"
+  url "https://www.nntb.no/~dreibh/fractalgenerator/download/fractgen-3.0.14.tar.xz"
   sha256 "06951765b2145456de54d2c5ff0c2d09685eb0951a5157399621bacf4a1f9244"
   license "GPL-3.0-or-later"
 

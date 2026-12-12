@@ -1,5 +1,5 @@
 Name: fractgen
-Version: 3.0.14~rc0
+Version: 3.0.14
 Release: 1
 Summary: Fractal Generator
 Group: Applications/Multimedia
@@ -151,6 +151,8 @@ the resulting images.
 
 
 %changelog
+* Sat Dec 12 2026 Thomas Dreibholz <thomas.dreibholz@gmail.com> - 3.0.14-1
+- New upstream release.
 * Fri Jul 31 2026 Thomas Dreibholz <thomas.dreibholz@gmail.com> - 3.0.13-1
 - New upstream release.
 * Fri Jun 12 2026 Thomas Dreibholz <thomas.dreibholz@gmail.com> - 3.0.12-1
