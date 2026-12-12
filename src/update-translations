@@ -19,16 +19,16 @@
 # Contact: dreibh@simula.no
 
 # Bash options:
-set -e
+set -eu
 
 PROGRAM="fractgen"
-SOURCES=`find . -mindepth 1 -maxdepth 1 -name "*.cc"`
+SOURCES=$(find . -mindepth 1 -maxdepth 1 -name "*.cc")
 LANGUAGES="de nb"
 
 for program in $PROGRAM ; do
    for language in $LANGUAGES ; do
-      tsFile=`echo "${PROGRAM}_${language}.ts" | tr "[:upper:]" "[:lower:]"`
-      qtchooser -qt=5 -run-tool=lupdate -no-obsolete ${SOURCES} -ts $tsFile
-      qtchooser -qt=5 -run-tool=lrelease $tsFile
+      tsFile=$(echo "${program}_${language}.ts" | tr "[:upper:]" "[:lower:]")
+      qtchooser -qt=5 -run-tool=lupdate -no-obsolete "${SOURCES}" -ts "$tsFile"
+      qtchooser -qt=5 -run-tool=lrelease "$tsFile"
    done
 done
