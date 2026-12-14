@@ -332,7 +332,7 @@ brew trust dreibh/tap
 Then, install FractGen:
 
 ```bash
-brew install fractgen
+brew install dreibh/tap/fractgen
 ```
 
 
